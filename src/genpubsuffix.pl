@@ -369,7 +369,7 @@ sub pstr_len
 
     my @bytes = unpack('C*', $str);
 
-    $ret = $ret . sprintf("%d", scalar(@bytes));
+    $ret = sprintf("%d", scalar(@bytes));
 
     return $ret;
 }
